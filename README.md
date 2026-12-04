@@ -1,3 +1,11 @@
+
+# Deej-Jeux
+**Version 1.0.1** par LeMelvinHD
+ **Ajouter un jeu Interdi Anti-Ban !** : choisit parmi les programmes ouverts avec une fenêtre visible. Le jeu est ajouté à la liste des jeux qui ferme AutoHotkey, puis synchronisé avec GitHub.
+ **Ajouter un jeu** : choisit parmi les programmes ouverts avec une fenêtre visible. Le jeu est ajouté à la liste des jeux, puis synchronisé avec GitHub.
+
+
+
 # Deej-Jeux
 **Version 1.0.0** par LeMelvinHD
 ## Menu de la barre des tâches
